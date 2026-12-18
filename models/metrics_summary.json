@@ -1,0 +1,146 @@
+{
+  "train_rows": 178396,
+  "val_rows": 6434,
+  "test_rows": 2123,
+  "num_features": 22,
+  "features": [
+    "Type",
+    "Category Name",
+    "Customer Country",
+    "Customer Segment",
+    "Department Name",
+    "Market",
+    "Order Country",
+    "Order Region",
+    "Product Name",
+    "Shipping Mode",
+    "Latitude",
+    "Longitude",
+    "Order Item Discount",
+    "Order Item Discount Rate",
+    "Order Item Product Price",
+    "Order Item Quantity",
+    "Sales",
+    "order_year",
+    "order_month",
+    "order_day",
+    "order_dayofweek",
+    "order_quarter"
+  ],
+  "best_model": "logistic_regression",
+  "selected_threshold_from_val": 0.35,
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.6975977390485163,
+      "precision": 0.8279952550415184,
+      "recall": 0.5841004184100418,
+      "f1": 0.6849852796859667,
+      "confusion_matrix": [
+        [
+          783,
+          145
+        ],
+        [
+          497,
+          698
+        ]
+      ],
+      "roc_auc": 0.7500342663396335
+    },
+    "random_forest": {
+      "accuracy": 0.6957136128120585,
+      "precision": 0.8173410404624277,
+      "recall": 0.5916317991631799,
+      "f1": 0.6864077669902913,
+      "confusion_matrix": [
+        [
+          770,
+          158
+        ],
+        [
+          488,
+          707
+        ]
+      ],
+      "roc_auc": 0.743882556629635
+    },
+    "xgboost": {
+      "accuracy": 0.6994818652849741,
+      "precision": 0.830367734282325,
+      "recall": 0.5857740585774058,
+      "f1": 0.6869479882237488,
+      "confusion_matrix": [
+        [
+          785,
+          143
+        ],
+        [
+          495,
+          700
+        ]
+      ],
+      "roc_auc": 0.7436291660655028
+    }
+  },
+  "best_model_val_thresholds": [
+    {
+      "threshold": 0.35,
+      "accuracy": 0.6052222567609574,
+      "precision": 0.5913696060037523,
+      "recall": 0.8969834945930564,
+      "f1": 0.7127996381727725
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.6580665216039788,
+      "precision": 0.6711829077644607,
+      "recall": 0.7330677290836654,
+      "f1": 0.7007616974972797
+    },
+    {
+      "threshold": 0.45,
+      "accuracy": 0.6935032639104756,
+      "precision": 0.802827965435978,
+      "recall": 0.5816733067729084,
+      "f1": 0.6745874587458746
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.6914827479017719,
+      "precision": 0.8405345211581292,
+      "recall": 0.5369948776323278,
+      "f1": 0.6553221045320368
+    },
+    {
+      "threshold": 0.55,
+      "accuracy": 0.6925707180603047,
+      "precision": 0.845945945945946,
+      "recall": 0.5344336937962436,
+      "f1": 0.6550401116149285
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.6925707180603047,
+      "precision": 0.845945945945946,
+      "recall": 0.5344336937962436,
+      "f1": 0.6550401116149285
+    }
+  ],
+  "best_model_test_at_selected_threshold": {
+    "accuracy": 0.6137541215261423,
+    "precision": 0.6026272577996716,
+    "recall": 0.9213389121338912,
+    "f1": 0.728656518861681,
+    "confusion_matrix": [
+      [
+        202,
+        726
+      ],
+      [
+        94,
+        1101
+      ]
+    ],
+    "roc_auc": 0.7500342663396335
+  }
+}
